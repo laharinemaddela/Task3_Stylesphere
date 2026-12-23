@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Enter the StyleSphere fashion experience: an editorial lookbook, a considered collection, and a point of view all your own." />
+    <meta name="theme-color" content="#e9e4dc" />
+    <title>StyleSphere — Fashion Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="topline"><span>Independent style, thoughtfully found</span><span>Complimentary shipping on orders over $100</span></div>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="StyleSphere home">STYLE<span>SPHERE</span><i>.</i></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+        <a href="#collection">The edit</a><a href="#lookbook">Lookbook</a><a href="#story">Our point of view</a>
+      </nav>
+      <a class="header-link" href="#collection">Discover the edit <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="editorial-hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-index"><span>01</span><span>THE AUTUMN EDITION</span><span>EST. FOR EVERY DAY</span></div>
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow">A study in personal style</p>
+            <h1 id="hero-title">The art of<br />being <em>well</em><br />dressed.</h1>
+            <div class="hero-note"><span class="note-mark">✳</span><p>Less about the label.<br />More about how it feels.</p></div>
+            <a class="text-link" href="#collection">Explore the collection <span>↘</span></a>
+          </div>
+          <div class="hero-visual">
+            <img class="hero-image" src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=1400&amp;q=88" alt="Model in a sculptural dark outfit against a warm studio backdrop" fetchpriority="high" />
+            <div class="hero-image-label"><span>THE SHAPE OF THINGS</span><span>LOOK 001 — 025</span></div>
+            <div class="hero-glass"><span>SS / 26</span><span>Dress for<br />yourself.</span><i>↗</i></div>
+          </div>
+          <div class="hero-caption"><span>FIG. 01</span><span>New perspective, same you.</span></div>
+        </div>
+        <a class="scroll-cue" href="#collection" aria-label="Scroll to collection"><span>SCROLL TO EXPLORE</span><i>↓</i></a>
+      </section>
+
+      <section class="collection section-wrap" id="collection" aria-labelledby="collection-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">Objects of affection / 01—10</p><h2 id="collection-title">The considered <em>edit.</em></h2></div>
+          <p class="section-aside">Found pieces for a wardrobe<br />that feels like your own.</p>
+        </div>
+        <div class="collection-toolbar">
+          <label class="search-field"><span class="visually-hidden">Search products</span><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="Find your piece" autocomplete="off" /></label>
+          <div class="filter-group">
+            <label for="rating-filter">Show</label>
+            <select id="rating-filter" aria-label="Filter products by rating">
+              <option value="all">All pieces</option><option value="4">Rated 4+ stars</option><option value="3">Rated 3+ stars</option>
+            </select>
+            <label for="price-sort">Sort</label>
+            <select id="price-sort" aria-label="Sort products by price">
+              <option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option>
+            </select>
+            <button class="refresh-button" id="refresh-products" type="button"><span aria-hidden="true">↻</span> Refresh</button>
+          </div>
+        </div>
+        <p class="results-summary" id="results-summary" aria-live="polite"></p>
+        <div class="product-grid" id="product-grid" aria-live="polite" aria-busy="true">
+          <p class="loading-message" id="products-status"><span class="loader" aria-hidden="true"></span>Curating the collection…</p>
+        </div>
+        <div class="collection-end"><span>STYLESPHERE / CURATED WITH INTENTION</span><span>— End of the edit —</span></div>
+      </section>
+
+      <section class="lookbook section-wrap" id="lookbook" aria-labelledby="lookbook-title">
+        <div class="section-heading lookbook-heading">
+          <div><p class="eyebrow">Moving image / seasonal notes</p><h2 id="lookbook-title">A little <em>in motion.</em></h2></div>
+          <p class="section-aside">Consider this your invitation<br />to see things differently.</p>
+        </div>
+        <div class="carousel" aria-roledescription="carousel" aria-label="StyleSphere fashion lookbook">
+          <div class="carousel-image-wrap">
+            <img class="carousel-image" id="carousel-image" src="" alt="" />
+            <div class="carousel-shade"></div>
+            <div class="carousel-overlay"><p class="eyebrow" id="carousel-kicker"></p><h3 id="carousel-caption"></h3></div>
+            <span class="carousel-side-note">A STYLE STUDY — STYLESPHERE JOURNAL</span>
+          </div>
+          <div class="carousel-controls">
+            <div class="slide-meta"><span id="carousel-count" aria-live="polite"></span><span class="slide-divider">/</span><span id="carousel-total"></span></div>
+            <div class="carousel-progress" aria-hidden="true"><span id="carousel-progress"></span></div>
+            <div class="slide-indicators" id="slide-indicators" role="group" aria-label="Choose a look"></div>
+            <div class="carousel-buttons">
+              <button class="carousel-button" id="carousel-prev" type="button" aria-label="Previous look">←</button>
+              <button class="carousel-button" id="carousel-next" type="button" aria-label="Next look">→</button>
+              <button class="carousel-button pause-button" id="carousel-toggle" type="button" aria-label="Pause slideshow" aria-pressed="false"><span id="carousel-toggle-icon">Ⅱ</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="manifesto" id="story">
+        <span class="manifesto-index">A NOTE ON GETTING DRESSED — 001</span>
+        <p class="manifesto-mark" aria-hidden="true">“</p>
+        <blockquote>Personal style is not found.<br />It is <em>made yours.</em></blockquote>
+        <p class="manifesto-credit">A reminder from StyleSphere</p>
+        <span class="manifesto-orbit" aria-hidden="true">S</span>
+      </section>
+
+      <section class="newsletter section-wrap">
+        <div><p class="eyebrow">A note from our world</p><h2>Good things,<br /><em>occasionally.</em></h2></div>
+        <p>New-season discoveries, styling notes, and pieces worth keeping. A thoughtful email, every now and then.</p>
+        <a class="text-link" href="mailto:hello@stylesphere.com">Write us a note <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand"><a class="wordmark footer-wordmark" href="#home">STYLE<span>SPHERE</span><i>.</i></a><p>Wear what feels like you.</p></div>
+        <div class="footer-links"><p class="eyebrow">In this world</p><a href="#collection">The considered edit</a><a href="#lookbook">Moving image</a><a href="#story">Our point of view</a></div>
+        <div class="footer-links"><p class="eyebrow">Find us</p><a href="mailto:hello@stylesphere.com">hello@stylesphere.com</a><a href="#home">Back to the beginning ↑</a></div>
+        <span class="footer-stamp">SS<br /><i>26</i></span>
+      </div>
+      <div class="footer-bottom"><span>© <span id="current-year"></span> StyleSphere. Considered, always.</span><span>DESIGNED TO FEEL LIKE YOU.</span></div>
+    </footer>
+
+    <dialog class="product-dialog" id="product-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Close product details">×</button>
+      <div class="dialog-content" id="dialog-content"></div>
+    </dialog>
+  </body>
+</html>
